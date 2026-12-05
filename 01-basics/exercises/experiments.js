@@ -20,3 +20,19 @@ let nolKoma = 0.1 + 0.2;
 
 nomor = 26;
 console.log(nomor); //dibagian ini nilai berhasil diubah
+
+let try1 = "abc" - 1;
+let try2 = "55" * "55";
+let try3 = "5" + "5";
+let try4 = +"55";
+
+console.log(try1);//ab
+console.log(try2);//110
+console.log(try3);//55
+console.log(try4);//55
+
+console.log("---");
+console.log(typeof try1);//string
+console.log(typeof try2);//number
+console.log(typeof try3);//number
+console.log(typeof try4);//number

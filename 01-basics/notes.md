@@ -6,3 +6,6 @@ Masih Bingung
 
 Baru tahu
 3. yang baru gue tau ternyata kalau ditulis typeof null tipe dari variabelnya berubah menjadi objek
+4. kalau + itu bisa dipakai menjumlahkan angka dan menyambung text, dipercobaan try3 itu menggabung text bukan menjumlahkan angka.
+5. yang membedakan number dan string yaitu tanda petik dua.
+6. kalau - hanya mengidentifikasi number kalau salah satu nya string maka outputnya jadi NaN. 
