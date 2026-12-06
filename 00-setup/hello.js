@@ -1,4 +1,5 @@
 const hello = "Hello world";
 
-// Prediksi: Hello World
-console.log(hello);
+console.log(hello); //Hello world
+
+console.log("halo"); //halo
