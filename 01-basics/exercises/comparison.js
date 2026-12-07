@@ -1,27 +1,39 @@
 let per1 = 5 === "5";
+let per12 = 5 == "5";
 let per2 = 0 === false;
+let per22 = 0 == false;
 let per3 = null === undefined;
+let per32 = null == undefined;
 let per4 = NaN === NaN;
+let per42 = NaN == NaN;
 let per5 = 10 > 9;
 let per6 = 1 === 1;
 
 console.log(per1);//false   -   false
+console.log(per12);//true   -   true
 console.log(per2);//false   -   false
+console.log(per22);//true   -   true
 console.log(per3);//false   -   false
+console.log(per32);//false  -   true
 console.log(per4);//true    -   false
+console.log(per42);//false  -   false
 console.log(per5);//true    -   true
 console.log(per6);//true    -   true
 
 
+let x = null;
+console.log(x === typeof null)
 
-function tarifCukur(number) {
-    if (0,1,2,3,4,5,6,7,8,9){
+
+
+function kelompokUmur(number) {
+    if (number < 11 ){
         return "Anak-anak";
-    } else if (10,11,12,13,14,15,16){
+    } else if (number >= 11 && number < 17){
         return "Remaja";
     } else {
         return "Dewasa";
     }
 }
 
-console.log(tarifCukur, 6);
+console.log(kelompokUmur(66));

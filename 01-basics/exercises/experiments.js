@@ -1,3 +1,5 @@
+console.log(halo);
+
 const nama = "Nami";
 let nomor = 30;
 let tambahAbjad = "170" + 1;
