@@ -1,0 +1,12 @@
+const nama = "Messi";
+let umur = 34;
+
+console.log(`Nama saya ${nama} umur saya ${umur}`);//Nama saya Messi umur saya 34
+console.log(`${1 + 2}`);//3
+console.log("1 + 2 = " + 1 + 2);//1 + 2 = 3
+
+for (let i = 1; i < 11; i++) {
+    console.log(i);//1,2,3,4,5,6,7,8,9,10
+}
+
+//jujur belum tahu

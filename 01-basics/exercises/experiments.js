@@ -1,5 +1,3 @@
-console.log(halo);
-
 const nama = "Nami";
 let nomor = 30;
 let tambahAbjad = "170" + 1;
@@ -41,3 +39,6 @@ console.log(typeof try2);//number   -   number
 console.log(typeof try3);//number   -   string
 console.log(typeof try4);//number   -   number
 console.log(typeof try5);//number   -   number
+
+console.log(halo)
+const halo = "halooo";

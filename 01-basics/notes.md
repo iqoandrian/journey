@@ -12,7 +12,7 @@ Baru tahu
 7. di percobaan try1 gue berpikir akan mengurangi 1 nilai dari string tapi ternyata jadi NaN dan dibagian typeof gue pikir bakal string karena gue ngelihat nilai pertamanya, try2 gue gak fokus ngeliat operasinya apa jadi gue pikir pertambahan, sedangkan di try3 typeof gue pikir akan menjadi tipe number tapi jadi string walaupun nilainya sebuah angka.
 
 8. let x = null;
-console.log(x === typeof null);
+if (x === null) {console.log("Null");}
 
-9. hasil per12,22,32,42 dengan (==) sangat menipu dengan hasil 3/4 hasilnya menyatakan true. sedangkan per1,2,3,4 dengan (===) membandingkan secara keseluruhan.
-10. di per4 gua memprediksi bakalan true ternyata false karena -bisa saja NaN tapi komponen pembentuk NaN beda nilainya. +NaN dianggap gak sama dengan nilai apapun, termasuk dirinya sendiri.
+9. hasil banding12,22,32,42 dengan (==) sangat menipu dengan hasil 3/4 hasilnya menyatakan true. sedangkan banding1,2,3,4 dengan (===) membandingkan dengan cara cek dulu kedua tipe data yang dibandingkan. itu merupakan alasan lebih banyak orang menggunakan (===) untuk membandingkan 
+10. di banding4 gua memprediksi bakalan true ternyata false karena NaN dianggap gak sama dengan nilai apapun, termasuk dirinya sendiri. Number.isNaN(NaN);
