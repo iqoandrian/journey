@@ -9,4 +9,15 @@ for (let i = 1; i < 11; i++) {
     console.log(i);//1,2,3,4,5,6,7,8,9,10
 }
 
-//jujur belum tahu
+let total = 0;
+for (let i = 1; i <= 100; i++) {
+    total += i;
+}
+console.log(total);//kalo sampe 4 hasilnya 10, kalo sampe 100 banyak
+
+let mundur = 5;
+let i = 5;
+while (i >= 0) {
+    console.log(i[mundur]);//5,4,3,2,1
+    mundur--;
+}

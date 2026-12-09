@@ -13,6 +13,8 @@ Baru tahu
 
 8. let x = null;
 if (x === null) {console.log("Null");}
+ini digunakan buat mastiin nilainya benar-benar null
 
 9. hasil banding12,22,32,42 dengan (==) sangat menipu dengan hasil 3/4 hasilnya menyatakan true. sedangkan banding1,2,3,4 dengan (===) membandingkan dengan cara cek dulu kedua tipe data yang dibandingkan. itu merupakan alasan lebih banyak orang menggunakan (===) untuk membandingkan 
 10. di banding4 gua memprediksi bakalan true ternyata false karena NaN dianggap gak sama dengan nilai apapun, termasuk dirinya sendiri. Number.isNaN(NaN);
+buat mastiin benar-benar NaN tanpa ganti tipe data dulu

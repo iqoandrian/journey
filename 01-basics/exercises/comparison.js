@@ -22,7 +22,10 @@ console.log(banding6);//true    -   true
 
 
 let x = null;
-console.log(x === typeof null)
+if (x === null) {
+    console.log("Null");
+}
+
 
 
 
