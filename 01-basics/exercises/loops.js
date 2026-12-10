@@ -13,11 +13,14 @@ let total = 0;
 for (let i = 1; i <= 100; i++) {
     total += i;
 }
-console.log(total);//kalo sampe 4 hasilnya 10, kalo sampe 100 banyak
+console.log(total);//kalo sampe 4 hasilnya 10, kalo sampe 100 banyak => 5050
 
-let mundur = 5;
 let i = 5;
 while (i >= 0) {
-    console.log(i[mundur]);//5,4,3,2,1
-    mundur--;
+    console.log(i);//1,1,1,1,1 => 5,4,3,2,1
+    i--;
+}
+
+for (let i = 1; i <= 30; i++) {
+    console.log(i);
 }
