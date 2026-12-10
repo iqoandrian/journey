@@ -15,12 +15,20 @@ for (let i = 1; i <= 100; i++) {
 }
 console.log(total);//kalo sampe 4 hasilnya 10, kalo sampe 100 banyak => 5050
 
-let i = 5;
-while (i >= 0) {
-    console.log(i);//1,1,1,1,1 => 5,4,3,2,1
-    i--;
+let sisa = 5;
+while (sisa >= 1) {
+    console.log(sisa);//5,4,3,2,1
+    sisa--;
 }
 
 for (let i = 1; i <= 30; i++) {
-    console.log(i);
+    if (i % 3 === 0 && i % 5 === 0) {
+        console.log("Fizzbuzz");
+    } else if (i % 3 === 0) {
+        console.log("Fizz");
+    } else if (i % 5 === 0) {
+        console.log("Buzz");
+    } else {
+        console.log(i);
+    }
 }
